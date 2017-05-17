@@ -3,6 +3,7 @@
 * [Java language rules](https://github.com/agileinfoways/Android-Guidelines/wiki/Java-language-rules)
 * [Java style rules](https://github.com/agileinfoways/Android-Guidelines/wiki/Java-style-rules)
 * [XML style rules](https://github.com/agileinfoways/Android-Guidelines/wiki/XML-style-rules)
+* [Code Commenting](https://github.com/agileinfoways/Android-Guidelines/wiki/Code-Comments)
 
 **Android IMP**
 * [Activity Lifecycle](https://github.com/agileinfoways/Android-Guidelines/wiki/Activity-Lifecycle#lifecycle-callbacks)
