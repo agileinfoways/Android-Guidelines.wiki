@@ -34,28 +34,28 @@ Git - https://git-scm.com/downloads
 ![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_8.png)
 5. Click on **Setting Icon** 
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_9.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_9.png)   
 6. Click on **Add** button  
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_10.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_10.png)  
 7. Check **Default Remote** and enter created **Git Repository's URL** and click OK
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_12.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_12.png)  
 8. Stage all files and commit code
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_15.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_15.png)  
 9. Click on **Git Flow** icon and click OK 
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_13.png)
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_14.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_13.png)  
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_14.png)  
 10. Create branch with name you like
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_18.png)
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_19.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_18.png)  
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_19.png)  
 11. Push code to server
 
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_21.png)
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_2.png)
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_21.png)  
+![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_2.png)  
 
 
 
