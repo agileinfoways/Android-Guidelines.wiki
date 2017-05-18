@@ -55,7 +55,7 @@ Git - https://git-scm.com/downloads
 11. Push code to server
 
 ![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_21.png)  
-![image](https://github.com/agileinfoways/Android-Guidelines/blob/master/screenshots/Screenshot_2.png)  
+
 
 
 
