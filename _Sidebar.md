@@ -16,3 +16,4 @@
 * [Important Third Party Libraries](https://github.com/agileinfoways/Android-Guidelines/wiki/Important-Third-Party-Libraries)
 * [Proguard Rules](https://github.com/agileinfoways/Android-Guidelines/wiki/Proguard-Rules)
 * [Speed Up Gradle Build Time](https://github.com/agileinfoways/Android-Guidelines/wiki/Speed-Up-Gradle-Build-Time)
+* [How to use Sourcetree?](https://github.com/agileinfoways/Android-Guidelines/wiki/How-to-use-Sourcetree%3F)
