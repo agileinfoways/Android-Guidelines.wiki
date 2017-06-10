@@ -15,3 +15,6 @@ allprojects {
     }
 }
 ```
+
+3. Tips  
+* https://android.jlelse.eu/how-to-speed-up-your-slow-gradle-builds-5d9a9545f91a
